@@ -28,7 +28,7 @@ function lumina(){
 
   passos:[
    {t:'Escolha o exame',d:'Encontre seu exame no site ou nos mande o pedido médico pelo WhatsApp.'},
-   {t:'Agende online ou pelo WhatsApp',d:'Escolha o melhor horário direto na agenda ou fale com a equipe — inclusive cedo, à noite ou no sábado.'},
+   {t:'Agende online ou pelo WhatsApp',d:'Escolha o melhor horário direto na agenda ou fale com a equipe — inclusive cedo ou no sábado.'},
    {t:'Receba o laudo na hora',d:'Você leva o resultado impresso em papel fotográfico logo após o exame, com cópia digital por QR code sempre salva em nuvem.'}
   ],
   areas:['Todos','Abdômen/Rins','Obstétrico','Pélvico e Reprodutivo','Pediátrico','Tireoide e Cervical','Mama e Axilas','Muscular e Articular','Reumatológico','Vascular / Doppler','Elastografia','Dermatológico','Estruturas Superficiais','Novidades em Ultrassonografia'],
@@ -95,7 +95,7 @@ function lumina(){
    {q:'Quanto tempo leva o exame e o laudo?',a:'A maioria dos exames leva de 15 a 40 minutos. O laudo é feito na hora: você leva o resultado impresso em papel fotográfico logo após o exame.'},
    {q:'Como acesso meu laudo?',a:'Você leva o laudo impresso em papel fotográfico na hora e recebe também a versão digital por QR code, sempre salva em nuvem — se perder o exame impresso, não se preocupe: há sempre uma cópia disponível.'},
    {q:'Vocês atendem convênio?',a:'Sim, temos diversas parcerias — consulte pelo WhatsApp.'},
-   {q:'Que horários vocês atendem?',a:'Atendemos em 3 períodos: matutino (07h30–12h00), vespertino (13h00–17h30) e Cinderela, o período noturno (18h30–22h00). Em breve, também atendimento domiciliar e agendamento por telefone/WhatsApp.'},
+   {q:'Que horários vocês atendem?',a:'Atendemos de segunda a sexta, de manhã (07h30–12h00) e à tarde (13h00–17h30), e aos sábados (08h00–13h00). Em breve, também atendimento domiciliar e agendamento por telefone/WhatsApp.'},
    {q:'O que é o Programa de Acompanhamento?',a:'É um benefício de organização dos seus exames de rotina na Lumina, com lembretes na data certa.'}
   ],
 
