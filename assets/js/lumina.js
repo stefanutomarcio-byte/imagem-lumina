@@ -95,7 +95,7 @@ function lumina(){
    {q:'Quanto tempo leva o exame e o laudo?',a:'A maioria dos exames leva de 15 a 40 minutos. O laudo é feito na hora: você leva o resultado impresso em papel fotográfico logo após o exame.'},
    {q:'Como acesso meu laudo?',a:'Você leva o laudo impresso em papel fotográfico na hora e recebe também a versão digital por QR code, sempre salva em nuvem — se perder o exame impresso, não se preocupe: há sempre uma cópia disponível.'},
    {q:'Vocês atendem convênio?',a:'Sim, temos diversas parcerias — consulte pelo WhatsApp.'},
-   {q:'Que horários vocês atendem?',a:'Atendemos de segunda a sexta, de manhã (07h30–12h00) e à tarde (13h00–17h30), e aos sábados (08h00–13h00). Em breve, também atendimento domiciliar e agendamento por telefone/WhatsApp.'},
+   {q:'Que horários vocês atendem?',a:'Atendemos de segunda a sexta, de manhã (07h30–12h00) e à tarde (13h00–17h30), e aos sábados (08h00–13h00). Agende pelo WhatsApp ou direto no site. Em breve, também atendimento domiciliar.'},
    {q:'O que é o Programa de Acompanhamento?',a:'É um benefício de organização dos seus exames de rotina na Lumina, com lembretes na data certa.'}
   ],
 

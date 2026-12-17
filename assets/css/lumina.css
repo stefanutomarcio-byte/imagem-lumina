@@ -307,3 +307,16 @@ input::placeholder,textarea::placeholder{opacity:1}
 .z-20{z-index:20}
 .z-50{z-index:50}
 .z-\[60\]{z-index:60}
+
+/* === Utilitários que faltaram na compilação do Tailwind (corrigido 12/2026) === */
+.h-20{height:5rem}.h-32{height:8rem}.pt-32{padding-top:8rem}.mb-1{margin-bottom:.25rem}
+.px-2{padding-left:.5rem;padding-right:.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}
+.max-w-sm{max-width:24rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-\[240px\]{max-width:240px}
+.sticky{position:sticky}.top-24{top:6rem}
+.uppercase{text-transform:uppercase}.font-bold{font-weight:700}
+.tracking-\[0\.16em\]{letter-spacing:.16em}.tracking-\[\.14em\]{letter-spacing:.14em}
+.text-\[8px\]{font-size:8px}.text-\[\.55rem\]{font-size:.55rem}.text-\[\.6rem\]{font-size:.6rem}.text-\[\.65rem\]{font-size:.65rem}
+.text-parchment\/60{color:rgba(239,231,218,.6)}
+.group:hover .group-hover\:text-copper-light{color:rgb(214,174,130)}
+@media (min-width:640px){.sm\:text-\[9\.5px\]{font-size:9.5px}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:p-6{padding:1.5rem}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1024px){.lg\:text-5xl{font-size:3rem;line-height:1}.lg\:col-span-2{grid-column:span 2/span 2}}
